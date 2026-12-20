@@ -1,0 +1,488 @@
+/* CÀI ĐẶT CHUNG */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* GIAO DIỆN TOÀN TRANG */
+
+body {
+    font-family: Arial, sans-serif;
+
+    background-color: #f1f5f9;
+
+    color: #263449;
+
+    line-height: 1.8;
+}
+
+/* HEADER */
+
+header {
+    background-color: #102a43;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 40px 20px;
+}
+
+/* TIÊU ĐỀ */
+
+header h1 {
+    font-size: 36px;
+
+    letter-spacing: 3px;
+}
+
+/* LỜI GIỚI THIỆU */
+
+header p {
+    margin: 10px 0 25px;
+}
+
+/* THANH MENU */
+
+nav a {
+    color: white;
+
+    text-decoration: none;
+
+    margin: 0 12px;
+
+    font-weight: bold;
+}
+
+/* HIỆU ỨNG KHI DI CHUỘT */
+
+nav a:hover {
+    color: #facc15;
+}
+
+/* NỘI DUNG CHÍNH */
+
+main {
+    max-width: 900px;
+
+    margin: 40px auto;
+
+    padding: 20px;
+}
+
+/* CÁC KHU VỰC NỘI DUNG */
+
+section {
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* TIÊU ĐỀ PHẦN NỘI DUNG */
+
+section h2 {
+    color: #1d4ed8;
+
+    margin-bottom: 15px;
+}
+/* KHU VỰC GIỚI THIỆU */
+
+.profile {
+    display: flex;
+
+    align-items: center;
+
+    gap: 30px;
+
+    margin: 25px 0;
+}
+
+/* ẢNH ĐẠI DIỆN */
+
+.avatar {
+    width: 180px;
+
+    height: 180px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 5px solid #bfdbfe;
+}
+
+/* THÔNG TIN CÁ NHÂN */
+
+.profile-info {
+    flex: 1;
+}
+
+.profile-info h3 {
+    font-size: 25px;
+
+    color: #1d4ed8;
+
+    margin-bottom: 10px;
+}
+
+.profile-info p {
+    margin-bottom: 12px;
+
+    text-align: justify;
+}
+
+/* DANH SÁCH THÔNG TIN */
+
+.personal-list {
+    margin-top: 15px;
+
+    padding-left: 25px;
+}
+
+.personal-list li {
+    margin-bottom: 10px;
+}
+
+/* HIỂN THỊ TRÊN ĐIỆN THOẠI */
+
+@media (max-width: 600px) {
+
+    .profile {
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+    .profile-info p {
+        text-align: left;
+    }
+
+}
+/* PHẦN SỞ THÍCH */
+
+.hobby-list,
+.priority-list {
+    padding-left: 25px;
+
+    margin-top: 15px;
+}
+
+.hobby-list li,
+.priority-list li {
+    margin-bottom: 12px;
+
+    padding: 10px;
+
+    background-color: #eff6ff;
+
+    border-radius: 8px;
+}
+
+.hobby-list strong {
+    color: #1d4ed8;
+}
+/* BẢNG MỤC TIÊU */
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #cbd5e1;
+
+    padding: 12px;
+
+    text-align: left;
+}
+
+th {
+    background-color: #1d4ed8;
+
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #eff6ff;
+}
+
+tr:hover {
+    background-color: #dbeafe;
+}
+/* THƯ VIỆN HÌNH ẢNH */
+
+.gallery {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+
+    margin-top: 25px;
+}
+
+.gallery-item {
+    background-color: #eff6ff;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    text-align: center;
+
+    padding-bottom: 15px;
+}
+
+.gallery-item img {
+    width: 100%;
+
+    height: 160px;
+
+    object-fit: cover;
+}
+
+.gallery-item h3 {
+    color: #1d4ed8;
+
+    margin: 10px;
+}
+
+.gallery-item p {
+    padding: 0 10px;
+
+    font-size: 14px;
+}
+
+/* HIỂN THỊ TRÊN ĐIỆN THOẠI */
+
+@media (max-width: 600px) {
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* VIDEO VÀ ÂM THANH */
+
+video {
+    width: 100%;
+
+    max-height: 450px;
+
+    border-radius: 12px;
+
+    margin-top: 20px;
+}
+
+audio {
+    width: 100%;
+
+    margin-top: 20px;
+}
+
+/* KHUNG IFRAME */
+
+iframe {
+    display: block;
+
+    width: 100%;
+
+    border: none;
+
+    border-radius: 12px;
+
+    margin-top: 20px;
+}
+/* LIÊN KẾT */
+
+.link-list {
+    padding-left: 25px;
+    margin-top: 20px;
+}
+
+.link-list li {
+    margin-bottom: 12px;
+}
+
+.link-list a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.link-list a:hover {
+    color: #1e40af;
+    text-decoration: underline;
+}
+
+/* BIỂU MẪU */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1e40af;
+}
+/* LIÊN KẾT */
+
+.link-list {
+    padding-left: 25px;
+    margin-top: 20px;
+}
+
+.link-list li {
+    margin-bottom: 12px;
+}
+
+.link-list a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.link-list a:hover {
+    color: #1e40af;
+    text-decoration: underline;
+}
+
+/* BIỂU MẪU */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1e40af;
+}
+/* FOOTER */
+footer {
+    background-color: #102a43;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 40px;
+}
+
+footer h3 {
+    font-size: 22px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+.copyright {
+    color: #cbd5e1;
+    font-size: 13px;
+    margin-top: 15px;
+}
+/* RESPONSIVE - ĐIỆN THOẠI */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+        font-size: 14px;
+    }
+
+    main {
+        margin: 15px auto;
+        padding: 10px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    .profile {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .avatar {
+        width: 150px;
+        height: 150px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    iframe {
+        height: 220px;
+    }
+}
